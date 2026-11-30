@@ -47,7 +47,7 @@
   <div>
     <h1>Plumbing Code Reference</h1>
     <div class="subtitle">Commercial Kitchen Drainage Systems — State & Local</div>
-    <div class="subtitle">Last reviewed: November 24, 2026</div>
+    <div class="subtitle">Last reviewed: November 30, 2026</div>
   </div>
 </header>
 
@@ -111,7 +111,7 @@ const jurisdictions = {
   mn: [
     { id: "mn-state", name: "Statewide (MN Rules 4714)", note: "Base UPC with MN amendments" },
     { id: "rochester", name: "Rochester", note: "Active FOG program; 90-day cleaning" },
-    { id: "duluth", name: "Duluth / WLSSD", note: "Regional FOG ordinance" },
+    { id: "duluth", name: "Duluth / WLSSD", note: "Exterior interceptor; no DW to GI" },
     { id: "bloomington", name: "Bloomington", note: "Local FOG rules" },
     { id: "brooklynpark", name: "Brooklyn Park", note: "Local FOG" },
     { id: "plymouth", name: "Plymouth", note: "Local FOG program" },
@@ -421,9 +421,9 @@ const details = {
   },
   duluth: {
     title: "Duluth / WLSSD, MN",
-    summary: "Western Lake Superior Sanitary District FOG ordinance applies to Duluth and surrounding communities.",
-    fixtures: [["3-Comp / Pot Sink", "Direct + tell-tale (MN rule)", "Grease"], ["Prep Sink", "Direct + tell-tale floor drain (MN rule)", "Grease"], ["Dishwasher", "Direct + tell-tale allowed", "Grease"], ["Ice Machine", "Air gap", "Sanitary"]],
-    notes: ["Grease interceptors required at all new FOG-generating facilities.", "Sized and installed per Minnesota Plumbing Code.", "Applies to Duluth, Hermantown, Proctor, and other WLSSD communities."]
+    summary: "Duluth City Code ch. 43 (§43-50.1 to 43-50.5) requires an exterior in-ground grease interceptor for food service facilities; WLSSD treats the wastewater regionally.",
+    fixtures: [["3-Comp / Pot Sink", "Direct + tell-tale (MN rule)", "Grease"], ["Prep Sink", "Direct + tell-tale floor drain (MN rule)", "Grease"], ["Dishwasher", "Direct + tell-tale allowed", "Sanitary (not to GI/trap in Duluth)"], ["Ice Machine", "Air gap", "Sanitary"]],
+    notes: ["Food service facilities must have a grease interceptor before discharging to city sewer, on the property and outside the building with unrestricted city access (Duluth City Code §43-50.3). Director may allow grease traps or other technology only where an interceptor is shown not feasible (§43-50.5).", "Prohibited (§43-50.2): dishwasher discharge to any grease interceptor or grease trap; wastewater over 140°F to an interceptor/trap; food grinders in new construction or renovation; operating an interceptor at 25% or more FOG + solids.", "Interceptor waste removed by licensed haulers (§43-50.4). Source: Duluth City Code ch. 43, duluthmn.gov.", "Hermantown, Proctor and other WLSSD communities: confirm each city's own sewer use/FOG ordinance."]
   },
   eagan: {
     title: "Eagan, MN",
@@ -465,7 +465,7 @@ const details = {
     title: "Bismarck, ND",
     summary: "City pretreatment program with FOG requirements.",
     fixtures: [["3-Comp / Pot Sink", "Usually indirect", "Grease"], ["Prep Sink", "Air gap", "Sanitary/Grease"], ["Dishwasher", "Indirect", "Grease"], ["Ice Machine", "Air gap", "Sanitary"]],
-    notes: ["Grease control equipment required.", "Pumping often twice per month or when 25% full.", "Follows UPC with local pretreatment rules."]
+    notes: ["Grease control equipment required.", "Interceptors: clean at least every 3 months or when FOG + solids reach 25% of liquid depth; grease traps: at least twice per month or at 25% of capacity (Bismarck Code Title 11.2, Industrial Pretreatment, 11.2-04).", "Follows UPC with local pretreatment rules."]
   },
   cheyenne: {
     title: "Cheyenne, WY",
