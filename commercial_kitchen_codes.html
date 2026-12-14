@@ -47,7 +47,7 @@
   <div>
     <h1>Plumbing Code Reference</h1>
     <div class="subtitle">Commercial Kitchen Drainage Systems — State & Local</div>
-    <div class="subtitle">Last reviewed: November 30, 2026</div>
+    <div class="subtitle">Last reviewed: December 14, 2026</div>
   </div>
 </header>
 
@@ -129,7 +129,7 @@ const jurisdictions = {
     { id: "stcloud", name: "St. Cloud", note: "Local FOG" },
     { id: "roseville", name: "Roseville", note: "FOG ordinance; interceptors ≤90-day cleaning" },
     { id: "baxter", name: "Baxter", note: "FSE interceptor; FOG trap for limited food service" },
-    { id: "shakopee", name: "Shakopee", note: "1,000 gal minimum exterior" },
+    { id: "shakopee", name: "Shakopee", note: "1,000 gal min exterior; interior OK if approved" },
     { id: "redwing", name: "Red Wing", note: "Exterior gravity for new FSEs" },
     { id: "elkriver", name: "Elk River", note: "FOG program" },
     { id: "mankato", name: "Mankato", note: "Local FOG" },
@@ -306,14 +306,16 @@ const details = {
   },
   shakopee: {
     title: "Shakopee, MN",
-    summary: "Requires minimum 1,000-gallon exterior underground gravity interceptor for food service.",
+    summary: "City Code §52.10 (Ord. O2026-018): every FSE needs grease-control equipment; exterior underground gravity interceptors must be at least 1,000 gal, and an interior interceptor is allowed for new construction if properly sized and approved by the city Plumbing Inspector.",
     fixtures: [["3-Comp / Pot Sink", "Direct + tell-tale (MN rule)", "Grease"], ["Prep Sink", "Direct + tell-tale floor drain (MN rule)", "Grease"], ["Dishwasher", "Direct + tell-tale allowed", "Grease"], ["Ice Machine", "Air gap", "Sanitary"]],
     notes: [
-      "Minimum 1,000 gallons exterior underground gravity interceptor.",
-      "Individual units limited to 2,000 gallons unless approved.",
-      "30-minute detention time preferred where consistent with the code.",
-      "New FSEs must install compliant interceptor before beginning operations.",
-      "Ordinance O2026-018 (adopted Oct 6, 2026) repeals and replaces City Code §52.10. Per Council meeting summaries: exterior interceptors pumped at least quarterly, interior traps inspected/cleaned weekly, applies to new and existing FSEs (retrofit on major renovation). Confirm against the adopted text."
+      "Exterior underground gravity interceptor: minimum 1,000 gallons; individual units max 2,000 gallons unless approved; over 2,000 gal required = multiple units in series; at least 30-minute detention where consistent with the MN Plumbing Code (§52.10.D).",
+      "New FSEs: interior (hydromechanical) or exterior gravity interceptor, installed before beginning operations; interior units must be properly sized, located and approved by the city Plumbing Inspector (§52.10.C.2–3).",
+      "Retrofit FSEs in existing buildings: interior interceptor allowed with written Building Official approval when an exterior unit is technically impracticable (applicant's burden) (§52.10.C.4).",
+      "Existing FSEs may keep a working system; if the city finds it deficient, corrections are due within 6 months of written notice (§52.10.E).",
+      "Maintenance: exterior interceptors completely pumped at least every 3 months (no decanting/back-flushing); interior interceptors completely cleaned at least weekly (§52.10.F).",
+      "Exemption possible only if testing shows FOG consistently under 100 mg/L, with written approval (§52.10.J).",
+      "Source: Ordinance O2026-018 (repeals/replaces City Code §52.10; council adoption Oct 6, 2026), text posted by the city: shakopeemn.gov/job_detail_T9_R59.php"
     ]
   },
   roseville: {
